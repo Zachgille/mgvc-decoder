@@ -1,0 +1,13 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+*.iso
+*.mkv
+*.yuv*
+*.264
+*.mvc
+samples/
+tools/bin/
+tools/work/
+manifest/
